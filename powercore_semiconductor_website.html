@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PowerCore Semiconductor — Powering the Next Generation</title>
+<meta name="description" content="PowerCore Semiconductor develops advanced power semiconductor technologies for a more electrified, efficient and connected world.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05070b;--panel:#0b1018;--text:#f5f8fc;--muted:#9aa7b8;--line:rgba(255,255,255,.10);--blue:#2f8cff;--cyan:#5ee7ff;--max:1240px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}a{text-decoration:none;color:inherit}button{font:inherit}
+.nav{position:fixed;top:0;left:0;right:0;z-index:1000;border-bottom:1px solid transparent;transition:.3s}.nav.scrolled{background:rgba(5,7,11,.78);backdrop-filter:blur(18px);border-color:var(--line)}
+.nav-inner{max-width:var(--max);margin:auto;height:76px;padding:0 24px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:20px;font-weight:800;letter-spacing:.12em}.brand span{color:var(--blue)}.links{display:flex;gap:28px;align-items:center}.links a{font-size:13px;color:#c8d1dc;transition:.2s}.links a:hover{color:#fff}.nav-cta,.btn-primary{background:#fff;color:#07101b;border:0;border-radius:999px;padding:12px 19px;font-weight:700;cursor:pointer}.nav-cta:hover,.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(255,255,255,.12)}.menu{display:none;background:none;border:0;color:white;font-size:26px}
+.hero{min-height:100vh;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(circle at 72% 38%,rgba(47,140,255,.19),transparent 34%),radial-gradient(circle at 20% 75%,rgba(94,231,255,.07),transparent 28%)}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:70px 70px;mask-image:linear-gradient(to bottom,black,transparent 85%);opacity:.45}
+.hero-inner{width:min(var(--max),100%);padding:130px 24px 90px;display:grid;grid-template-columns:1fr .9fr;gap:50px;align-items:center;position:relative;z-index:1}.eyebrow{color:var(--cyan);font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin-bottom:22px}.hero h1{font-size:clamp(52px,7vw,92px);line-height:.98;letter-spacing:-.065em;max-width:800px}.hero p{color:var(--muted);font-size:18px;max-width:650px;margin:26px 0 34px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn-secondary{border:1px solid var(--line);background:rgba(255,255,255,.035);color:#fff;border-radius:999px;padding:12px 19px;font-weight:600}.btn-secondary:hover{background:rgba(255,255,255,.08)}
+.chip-art{aspect-ratio:1;max-width:520px;margin:auto;position:relative;display:grid;place-items:center}.wafer{width:72%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#27496e,#0d1b2d 48%,#07101c 70%);border:1px solid rgba(94,231,255,.4);box-shadow:0 0 80px rgba(47,140,255,.18),inset 0 0 50px rgba(94,231,255,.08);position:relative}.wafer:before,.wafer:after{content:"";position:absolute;inset:12%;border-radius:50%;border:1px solid rgba(94,231,255,.16)}.wafer:after{inset:25%;border-color:rgba(47,140,255,.25)}.circuit{position:absolute;inset:0}.circuit i{position:absolute;height:1px;background:linear-gradient(90deg,transparent,var(--cyan),transparent);box-shadow:0 0 10px rgba(94,231,255,.7);transform-origin:left center}.circuit i:nth-child(1){width:46%;left:5%;top:30%;transform:rotate(18deg)}.circuit i:nth-child(2){width:42%;right:2%;top:40%;transform:rotate(-28deg)}.circuit i:nth-child(3){width:40%;left:8%;top:63%;transform:rotate(-22deg)}.circuit i:nth-child(4){width:36%;right:7%;top:70%;transform:rotate(22deg)}.pulse{position:absolute;width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 20px 6px rgba(94,231,255,.45);animation:pulse 2.2s infinite}.pulse.p1{left:27%;top:37%}.pulse.p2{right:25%;top:49%;animation-delay:.7s}.pulse.p3{left:31%;bottom:27%;animation-delay:1.2s}@keyframes pulse{50%{transform:scale(1.8);opacity:.55}}
+section{padding:120px 24px}.container{max-width:var(--max);margin:auto}.section-head{max-width:720px;margin-bottom:58px}.section-head h2{font-size:clamp(38px,5vw,62px);line-height:1.02;letter-spacing:-.045em}.section-head p{color:var(--muted);margin-top:18px;font-size:17px}.kicker{color:var(--blue);font-size:12px;text-transform:uppercase;letter-spacing:.2em;font-weight:700;margin-bottom:15px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018));border:1px solid var(--line);border-radius:22px;padding:30px;min-height:290px;position:relative;overflow:hidden;transition:.35s}.card:hover{transform:translateY(-6px);border-color:rgba(47,140,255,.45);box-shadow:0 25px 70px rgba(0,0,0,.25)}.card:after{content:"";position:absolute;width:160px;height:160px;right:-70px;bottom:-70px;background:radial-gradient(circle,rgba(47,140,255,.2),transparent 65%)}.icon{width:46px;height:46px;border:1px solid rgba(94,231,255,.25);border-radius:14px;display:grid;place-items:center;color:var(--cyan);margin-bottom:55px;background:rgba(94,231,255,.04)}.card h3{font-size:22px;margin-bottom:9px}.card p{color:var(--muted);font-size:14px}.link{display:inline-block;margin-top:22px;color:#dbeaff;font-size:13px;font-weight:700}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.product{padding:28px;border:1px solid var(--line);border-radius:18px;background:#080d14;min-height:190px}.product small{color:var(--blue);font-weight:700}.product h3{margin:12px 0 8px;font-size:20px}.product p{font-size:13px;color:var(--muted)}
+.industry-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.industry{min-height:330px;border-radius:24px;border:1px solid var(--line);padding:32px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;background:linear-gradient(145deg,#101722,#070a0f)}.industry:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 25%,rgba(47,140,255,.24),transparent 38%);opacity:.8}.industry>*{position:relative}.industry h3{font-size:30px}.industry p{color:var(--muted);max-width:480px;margin-top:8px}
+.rnd{background:linear-gradient(180deg,#070b11,#05070b)}.research{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.research-list{display:grid;gap:10px}.research-item{border-top:1px solid var(--line);padding:20px 0;display:flex;justify-content:space-between;color:#dce5ef}.research-item span{color:var(--muted);font-size:13px}.diagram{aspect-ratio:1;border:1px solid var(--line);border-radius:50%;position:relative;display:grid;place-items:center;background:radial-gradient(circle,rgba(47,140,255,.14),transparent 52%)}.diagram .core{width:120px;height:120px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(94,231,255,.5);color:var(--cyan);font-weight:800;font-size:12px;letter-spacing:.1em}.orbit{position:absolute;border:1px dashed rgba(94,231,255,.2);border-radius:50%;inset:16%}.orbit.o2{inset:30%}.node{position:absolute;padding:8px 11px;border:1px solid var(--line);background:#0b111a;border-radius:999px;font-size:11px;color:#cbd7e4}.n1{top:4%;left:42%}.n2{right:4%;top:45%}.n3{bottom:5%;left:38%}.n4{left:4%;top:45%}
+.manufacture{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.steps{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:45px}.step{padding:24px 16px;border-left:1px solid var(--line);min-height:150px}.step:first-child{border-left:0}.step b{font-size:13px;color:var(--blue)}.step h3{margin-top:15px;font-size:17px}.step p{font-size:12px;color:var(--muted);margin-top:6px}
+.vision{background:radial-gradient(circle at 50% 50%,rgba(47,140,255,.14),transparent 45%);text-align:center}.world{height:330px;margin:40px auto 0;max-width:900px;border:1px solid var(--line);border-radius:28px;position:relative;overflow:hidden;background-image:linear-gradient(rgba(47,140,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(47,140,255,.04) 1px,transparent 1px);background-size:40px 40px}.world:before{content:"";position:absolute;inset:18% 10%;border:1px solid rgba(94,231,255,.18);border-radius:50% 48% 52% 46%;transform:rotate(-8deg)}.world:after{content:"ASIA     EUROPE     AMERICAS";position:absolute;inset:0;display:grid;place-items:center;color:rgba(198,221,245,.45);font-size:12px;letter-spacing:.25em}
+.jobs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:35px}.job{border:1px solid var(--line);padding:20px;border-radius:16px;color:#d9e4ef;background:rgba(255,255,255,.02);font-size:13px}
+.cta{padding:150px 24px;text-align:center;background:radial-gradient(circle at center,rgba(47,140,255,.18),transparent 42%)}.cta h2{font-size:clamp(46px,7vw,82px);line-height:1;letter-spacing:-.06em}.cta p{color:var(--muted);margin:20px auto 30px;max-width:580px}
+footer{border-top:1px solid var(--line);padding:60px 24px 30px}.footer-grid{max-width:var(--max);margin:auto;display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:50px}.footer-brand p{color:var(--muted);font-size:13px;max-width:280px;margin-top:15px}.footer-col h4{font-size:12px;text-transform:uppercase;letter-spacing:.15em;color:#fff;margin-bottom:16px}.footer-col a{display:block;color:var(--muted);font-size:13px;margin:9px 0}.footer-bottom{max-width:var(--max);margin:50px auto 0;padding-top:20px;border-top:1px solid var(--line);font-size:11px;color:#667386;display:flex;justify-content:space-between}
+.reveal{opacity:0;transform:translateY(25px);transition:.8s ease}.reveal.show{opacity:1;transform:none}
+@media(max-width:900px){.links{display:none}.menu{display:block}.nav-cta{display:none}.hero-inner,.research{grid-template-columns:1fr}.chip-art{max-width:420px}.cards,.products{grid-template-columns:1fr 1fr}.steps{grid-template-columns:repeat(3,1fr)}.step:nth-child(4){border-left:0}.jobs{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.nav-inner{height:68px}.hero-inner{padding-top:115px}.hero h1{font-size:50px}.hero p{font-size:16px}.cards,.products,.industry-grid,.jobs{grid-template-columns:1fr}section{padding:85px 20px}.steps{grid-template-columns:1fr 1fr}.step:nth-child(odd){border-left:0}.footer-grid{grid-template-columns:1fr}.footer-bottom{display:block}.footer-bottom span{display:block;margin-top:7px}}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">POWER<span>CORE</span></a>
+    <div class="links">
+      <a href="#technology">Technology</a><a href="#products">Products</a><a href="#industries">Industries</a>
+      <a href="#rnd">R&D</a><a href="#about">About</a><a href="#careers">Careers</a>
+    </div>
+    <a class="nav-cta" href="#contact">Partner With Us →</a>
+    <button class="menu" id="menu" aria-label="Open menu">☰</button>
+  </div>
+</nav>
+
+<main id="top">
+<section class="hero">
+  <div class="grid-bg"></div>
+  <div class="hero-inner">
+    <div class="reveal">
+      <div class="eyebrow">Power Semiconductor Technology</div>
+      <h1>Powering the Next Generation.</h1>
+      <p>Advanced power semiconductor technologies engineered for a more electrified, efficient, and connected world.</p>
+      <div class="actions"><a class="btn-primary" href="#technology">Explore Technology →</a><a class="btn-secondary" href="#contact">Partner With Us →</a></div>
+    </div>
+    <div class="chip-art reveal" aria-label="Abstract semiconductor visualization">
+      <div class="wafer"></div><div class="circuit"><i></i><i></i><i></i><i></i></div>
+      <div class="pulse p1"></div><div class="pulse p2"></div><div class="pulse p3"></div>
+    </div>
+  </div>
+</section>
+
+<section id="technology">
+  <div class="container">
+    <div class="section-head reveal"><div class="kicker">01 / Technology</div><h2>Semiconductors Built for Power.</h2><p>We develop advanced semiconductor technologies designed to make power conversion faster, smaller, smarter and more efficient.</p></div>
+    <div class="cards">
+      <article class="card reveal"><div class="icon">Si</div><h3>Silicon</h3><p>Reliable and cost-effective power technology for high-volume applications.</p><a class="link" href="#products">Explore →</a></article>
+      <article class="card reveal"><div class="icon">SiC</div><h3>Silicon Carbide</h3><p>High-efficiency power technology for electric mobility, renewable energy and high-voltage systems.</p><a class="link" href="#products">Explore →</a></article>
+      <article class="card reveal"><div class="icon">GaN</div><h3>Gallium Nitride</h3><p>High-frequency power solutions for compact and next-generation electronics.</p><a class="link" href="#products">Explore →</a></article>
+    </div>
+  </div>
+</section>
+
+<section id="products">
+  <div class="container">
+    <div class="section-head reveal"><div class="kicker">02 / Products</div><h2>Power Devices. Engineered for Performance.</h2></div>
+    <div class="products">
+      <article class="product reveal"><small>01</small><h3>Power MOSFETs</h3><p>High-efficiency switching solutions for modern power systems.</p></article>
+      <article class="product reveal"><small>02</small><h3>IGBTs</h3><p>High-power semiconductor devices for industrial applications.</p></article>
+      <article class="product reveal"><small>03</small><h3>Gate Drivers</h3><p>Precision control technologies for advanced power systems.</p></article>
+      <article class="product reveal"><small>04</small><h3>Power Management ICs</h3><p>Highly integrated solutions for efficient power management.</p></article>
+      <article class="product reveal"><small>05</small><h3>SiC Power Modules</h3><p>High-voltage, high-efficiency solutions for demanding applications.</p></article>
+      <article class="product reveal"><small>06</small><h3>Battery Management ICs</h3><p>Intelligent technologies for next-generation battery systems.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="industries">
+  <div class="container">
+    <div class="section-head reveal"><div class="kicker">03 / Industries</div><h2>Powering a More Electrified World.</h2></div>
+    <div class="industry-grid">
+      <article class="industry reveal"><h3>Renewable Energy</h3><p>Power semiconductors for solar inverters, energy storage and grid infrastructure.</p></article>
+      <article class="industry reveal"><h3>Electric Mobility</h3><p>Technologies for EV powertrains, charging infrastructure and battery systems.</p></article>
+      <article class="industry reveal"><h3>Industrial</h3><p>Solutions for motor drives, automation, robotics and industrial power systems.</p></article>
+      <article class="industry reveal"><h3>Data Centers</h3><p>High-efficiency power conversion for modern computing infrastructure.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="rnd" id="rnd">
+  <div class="container research">
+    <div>
+      <div class="section-head reveal"><div class="kicker">04 / R&D</div><h2>Engineering What Comes Next.</h2><p>Our research focuses on advanced materials, semiconductor devices, power electronics and packaging technologies that define the next generation of energy systems.</p></div>
+      <div class="research-list reveal">
+        <div class="research-item"><b>Materials Science</b><span>01</span></div>
+        <div class="research-item"><b>Device Engineering</b><span>02</span></div>
+        <div class="research-item"><b>Chip Design</b><span>03</span></div>
+        <div class="research-item"><b>Power Electronics</b><span>04</span></div>
+        <div class="research-item"><b>Advanced Packaging</b><span>05</span></div>
+      </div>
+    </div>
+    <div class="diagram reveal"><div class="orbit"></div><div class="orbit o2"></div><div class="core">POWERCORE</div><div class="node n1">MATERIAL</div><div class="node n2">DEVICE</div><div class="node n3">PACKAGE</div><div class="node n4">SYSTEM</div></div>
+  </div>
+</section>
+
+<section class="manufacture">
+  <div class="container">
+    <div class="section-head reveal"><div class="kicker">05 / Manufacturing</div><h2>Precision at Every Layer.</h2><p>From semiconductor architecture to final qualification, every stage is engineered around performance, reliability and precision.</p></div>
+    <div class="steps">
+      <div class="step reveal"><b>01</b><h3>Design</h3><p>Architecture & IP</p></div><div class="step reveal"><b>02</b><h3>Wafer</h3><p>Process preparation</p></div><div class="step reveal"><b>03</b><h3>Fabrication</h3><p>Device manufacturing</p></div><div class="step reveal"><b>04</b><h3>Packaging</h3><p>Assembly & integration</p></div><div class="step reveal"><b>05</b><h3>Testing</h3><p>Electrical validation</p></div><div class="step reveal"><b>06</b><h3>Qualification</h3><p>Reliability assurance</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="vision">
+  <div class="container">
+    <div class="section-head reveal" style="margin-inline:auto;text-align:center"><div class="kicker">06 / Global Vision</div><h2>Designed Here. Built for the World.</h2><p>PowerCore is building technology for global markets across Asia, Europe, North America and beyond.</p></div>
+    <div class="world reveal"></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="section-head reveal"><div class="kicker">07 / Company</div><h2>Building the Power Infrastructure of Tomorrow.</h2><p>PowerCore Semiconductor develops advanced power technologies that enable cleaner energy, smarter mobility and more efficient industry.</p></div>
+    <div class="cards">
+      <article class="card reveal"><div class="icon">01</div><h3>Innovation</h3><p>Pushing semiconductor technology forward.</p></article>
+      <article class="card reveal"><div class="icon">02</div><h3>Reliability</h3><p>Engineering products customers can depend on.</p></article>
+      <article class="card reveal"><div class="icon">03</div><h3>Efficiency</h3><p>Making every watt work harder.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="careers">
+  <div class="container">
+    <div class="section-head reveal"><div class="kicker">08 / Careers</div><h2>Build the Future of Power.</h2><p>Join engineers, scientists and innovators working to redefine semiconductor technology.</p></div>
+    <div class="jobs">
+      <div class="job reveal">Semiconductor Design Engineer</div><div class="job reveal">Analog IC Engineer</div><div class="job reveal">Power Electronics Engineer</div><div class="job reveal">Device Engineer</div>
+      <div class="job reveal">Verification Engineer</div><div class="job reveal">Packaging Engineer</div><div class="job reveal">Materials Scientist</div><div class="job reveal">Applications Engineer</div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="container reveal">
+    <div class="kicker">Partner With PowerCore</div><h2>Let's Build What's Next.</h2>
+    <p>Partner with PowerCore to build the technologies powering tomorrow's world.</p>
+    <div class="actions" style="justify-content:center"><a class="btn-primary" href="mailto:partnerships@powercore.example">Start a Partnership →</a><a class="btn-secondary" href="mailto:hello@powercore.example">Contact PowerCore →</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand"><a class="brand" href="#top">POWER<span>CORE</span></a><p>Powering the Next Generation.</p></div>
+    <div class="footer-col"><h4>Company</h4><a href="#about">About</a><a href="#careers">Careers</a><a href="#contact">Contact</a><a href="#top">News</a></div>
+    <div class="footer-col"><h4>Technology</h4><a href="#technology">Silicon</a><a href="#technology">SiC</a><a href="#technology">GaN</a><a href="#rnd">R&D</a></div>
+    <div class="footer-col"><h4>Products</h4><a href="#products">MOSFETs</a><a href="#products">IGBTs</a><a href="#products">Gate Drivers</a><a href="#products">SiC Modules</a></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 PowerCore Semiconductor. All rights reserved.</span><span>Built for the future of power.</span></div>
+</footer>
+
+<script>
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',window.scrollY>20));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+document.getElementById('menu').addEventListener('click',()=>{
+  const links=document.querySelector('.links');
+  const open=links.style.display==='flex';
+  links.style.display=open?'none':'flex';
+  if(!open){links.style.position='absolute';links.style.top='68px';links.style.left='12px';links.style.right='12px';links.style.padding='20px';links.style.flexDirection='column';links.style.alignItems='flex-start';links.style.background='rgba(5,7,11,.96)';links.style.border='1px solid rgba(255,255,255,.1)';links.style.borderRadius='16px'}
+});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{document.querySelector('.links').style.display=''}));
+</script>
+</body>
+</html>
